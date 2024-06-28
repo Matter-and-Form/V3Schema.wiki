@@ -32,11 +32,7 @@ Please note that the THREE scanner is a local network device and can only be com
 
 > Refer to the [Basic Usage](#basic-usage) section for a more complete code snippet in Python and JavaScript to help you get up and running.
 
-```javascript
-const WebSocket = require('ws');
-
-const ws = new WebSocket('ws://matterandform.local:8081');
-```
+> Using Python 
 
 ```python
 import asyncio
@@ -46,6 +42,14 @@ async def connect():
     await websockets.connect("ws://matterandform.local:8081")
 
 asyncio.run(connect())
+```
+
+> Using JavaScript
+
+```javascript
+const WebSocket = require('ws');
+
+const ws = new WebSocket('ws://matterandform.local:8081');
 ```
 
 ## Interacting with the THREE
