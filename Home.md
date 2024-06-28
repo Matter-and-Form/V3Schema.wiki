@@ -8,6 +8,6 @@ Using the WebSocket server, you can build your own integrations with automation 
 
 Click here to see the [documentation for the latest version](wiki/THREE-‐-API-v3.0.0)
 
-## Version History
+# Version History
 
 * [THREE v3.0.0](wiki/THREE-‐-API-v3.0.0)
