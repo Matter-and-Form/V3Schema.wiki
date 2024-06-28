@@ -30,7 +30,7 @@ Connect to the WebSocket server over port 8081: `ws://matterandform.local:8081`,
 
 Please note that the THREE scanner is a local network device and can only be communicated with from within the same network by default.
 
-> Refer to the [Basic Usage](#basic-usage) section for a more complete code snippet in Python and JavaScript to help you get up and running.
+Refer to the [Basic Usage](#basic-usage) section for a more complete code snippet in Python and JavaScript to help you get up and running.
 
 > Using Python 
 
