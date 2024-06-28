@@ -19,9 +19,6 @@ Using the WebSocket server, you can build your own integrations with automation 
   - [Opening a project](#opening-a-project) 
   - [Creating a scan](#creating-a-scan) 
 - [Protocol Documentation](#protocol-documentation)
-  - [Settings](#settings)
-  - [Descriptors](#descriptors)
-  - [Available Tasks](#available-tasks)
 
 # Getting Started
 
