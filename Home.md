@@ -10,6 +10,6 @@ Click here to see the [documentation for the latest version](wiki/THREE-‐-API-
 
 # Version History
 
-* [THREE v4.0.0](wiki/THREE-‐-API-v11.2.0)
+* [THREE v11.2.0](wiki/THREE-‐-API-v11.2.0)
 * [THREE v4.0.0](wiki/THREE-‐-API-v4.0.0)
 * [THREE v3.0.0](wiki/THREE-‐-API-v3.0.0)
