@@ -15,3 +15,4 @@ Click here to see the [documentation for the latest version](wiki/THREE-‐-API-
 * [THREE v11.2.0](wiki/THREE-‐-API-v11.2.0)
 * [THREE v11.3.0](wiki/THREE-‐-API-v11.3.0)
 * [THREE v11.4.0](wiki/THREE-‐-API-v11.4.0)
+* [THREE v11.4.0](wiki/THREE-‐-API-v11.4.0)
